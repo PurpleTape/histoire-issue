@@ -1,0 +1,24 @@
+{
+  "name": "histoire-example-vue3-vuetify",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "story:dev": "histoire dev",
+    "story:build": "histoire build",
+    "story:preview": "histoire preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "tailwindcss": "^4.1.15",
+    "vue": "^3.5.22",
+    "vuetify": "^3.10.6"
+  },
+  "devDependencies": {
+    "@histoire/plugin-vue": "^1.0.0-alpha.4",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "histoire": "^1.0.0-alpha.4",
+    "vite": "^7.1.11",
+    "vite-plugin-vuetify": "2.1.2"
+  }
+}
